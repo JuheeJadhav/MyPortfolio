@@ -2,6 +2,15 @@ import { useState } from 'react'
 
 const PROJECTS = [
   {
+    icon: '🧪',
+    title: 'Automation Tools Website',
+    sub: 'Full-stack · End-to-end',
+    tags: ['python', 'django', 'react-typescript','docker','postgressql'],
+    detail: 'Recently developed a web-based platform featuring automation tools designed to reduce manual effort and improve the productivity of internal team members. I independently handled the entire development lifecycle, including tool development, backend logic, database management, and deployment, taking the project from concept to production.',
+    accent: 'rgba(186,117,23,0.12)',
+    tagColor: { bg: 'rgba(186,117,23,0.15)', border: 'rgba(186,117,23,0.3)', text: '#EF9F27' },
+  },
+  {
     icon: '📊',
     title: 'Reports Module',
     sub: 'Full-stack · End-to-end',
@@ -28,6 +37,7 @@ const PROJECTS = [
     accent: 'rgba(186,117,23,0.12)',
     tagColor: { bg: 'rgba(186,117,23,0.15)', border: 'rgba(186,117,23,0.3)', text: '#EF9F27' },
   },
+  
 ]
 
 export default function Projects() {

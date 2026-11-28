@@ -4,14 +4,19 @@ const ALL = [
   { name: 'Python',       pct: 88, cat: 'backend'  },
   { name: 'Django / DRF', pct: 85, cat: 'backend'  },
   { name: 'REST APIs',    pct: 87, cat: 'backend'  },
-  { name: 'SQL',          pct: 72, cat: 'backend'  },
+  { name: 'SQL',          pct: 80, cat: 'database'  },
+  { name: 'postgresql',   pct: 80, cat: 'database'  },
   { name: 'React',        pct: 75, cat: 'frontend' },
   { name: 'TypeScript',   pct: 70, cat: 'frontend' },
-  { name: 'CI / CD',          pct: 90, cat: 'tools'    },
   { name: 'QA / Testing', pct: 92, cat: 'tools'    },
+  { name: 'Docker', pct: 50, cat: 'devops'},
+  { name: 'Kubernetes', pct: 50, cat: 'devops'},
+  { name: 'Python-Streamlit', pct: 70, cat: 'frontend' },
+  { name: 'CI-CD',    pct: 90, cat: 'backend'  },
+
 ]
 
-const CATS = ['all', 'backend', 'frontend', 'tools']
+const CATS = ['all', 'backend', 'frontend','devops','database']
 
 export default function Skills() {
   const [cat, setCat] = useState('all')

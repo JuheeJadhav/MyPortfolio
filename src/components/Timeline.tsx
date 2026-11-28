@@ -1,6 +1,14 @@
 const ITEMS = [
   {
-    date: 'Apr 2026 – Present',
+    date: 'July 2026 – Present',
+    role: 'Python Software Developer',
+    company: 'Corient Business Solutions Pvt Ltd',
+    desc: 'Currently developing user-friendly software applications and automation tools using Python, Django, PostgreSQL, and React (TypeScript), while leveraging Claude and other AI tools to enhance development workflows, improve productivity, and build smarter solutions.',
+    color: '#1D9E75',
+    type: 'work',
+  },
+  {
+    date: 'Apr 2026 – July 2026',
     role: 'Software Developer',
     company: 'Singhania Education Services Pvt Ltd',
     desc: 'Promoted from QA Analyst. Developing scalable REST APIs with Django REST Framework, building responsive UIs with React.js and TypeScript, and optimising database performance with PostgreSQL/MySQL.',

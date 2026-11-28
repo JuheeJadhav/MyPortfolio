@@ -3,7 +3,8 @@ import { useEffect, useState, useRef } from 'react'
 const ROLES = [
   'Full-Stack Developer',
   'Django REST Framework',
-  'React + TypeScript Dev'
+  'React + TypeScript Dev',
+  'Python + ai'
 ]
 
 export default function Hero() {
@@ -101,7 +102,7 @@ export default function Hero() {
             maxWidth: 460,
             marginBottom: 24,
           }}>
-            Software Engineer with 3 years of experience building scalable web applications using Python, Django, and React. I specialize in backend development, API design, and creating reliable systems with a strong focus on performance and clean architecture.
+            Software Engineer with 3+ years of experience building scalable web applications using Python, Django, and React. I specialize in backend development, API design, and creating reliable systems with a strong focus on performance and clean architecture. I also leverage AI tools and technologies, including Claude and other AI-powered solutions, to streamline development workflows, enhance productivity, and build smarter, more efficient applications.
           </p>
 
           {/* Badges row */}
