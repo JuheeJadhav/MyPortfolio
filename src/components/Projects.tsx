@@ -3,6 +3,15 @@ import { useState } from 'react'
 const PROJECTS = [
   {
     icon: '🧪',
+    title: 'AI Chatbot',
+    sub: 'Personal Project',
+    tags: ['python', 'streamlit', 'Ollama','sqlite'],
+    detail: 'Developed a local AI-powered chatbot using Python, Streamlit, and Ollama with the Qwen 2.5 (0.5B) language model. Implemented persistent chat history using SQLite, allowing users to save, revisit, and delete conversations. Added configurable application settings using JSON and integrated a user-friendly chat interface that runs locally without paid API services.',
+    accent: 'rgba(186,117,23,0.12)',
+    tagColor: { bg: 'rgba(186,117,23,0.15)', border: 'rgba(186,117,23,0.3)', text: '#EF9F27' },
+  },
+  {
+    icon: '🧪',
     title: 'Automation Tools Website',
     sub: 'Full-stack · End-to-end',
     tags: ['python', 'django', 'react-typescript','docker','postgressql'],
